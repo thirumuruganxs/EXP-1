@@ -1,130 +1,147 @@
-# EXP-1: VERIFICATION OF KIRCHHOFF'S LAWS
+EXP-1
 
-## AIM
+EXPT NO: 1 — VERIFICATION OF KIRCHHOFF’S LAWS
 
-a. To verify Kirchhoff's Voltage Law (KVL) for the given circuit.
+AIM
 
-b. To verify Kirchhoff's Current Law (KCL) for the given circuits.
+a. To verify Kirchhoff’s Voltage Law (KVL) for the given circuit.
+b. To verify Kirchhoff’s Current Law (KCL) for the given circuits.
 
-## APPARATUS REQUIRED
+APPARATUS REQUIRED:
+S.No.	Components	Range	Quantity
+1	Resistor	1kΩ	3
+2	Voltmeter (DC)	0-30V	3
+3	Ammeter (DC)	(0-200)mA	3
+4	Bread Board	—	1
+5	Regulated Power Supply	(0-30)V	1
+6	Connecting wires	—	As required
+THEORY:
 
-| S.No. | Components | Range | Quantity |
-|---|---|---|---|
-| 1 | Resistor | As per circuit | As required |
-| 2 | Voltmeter (DC) | 0–30 V | 3 |
-| 3 | Ammeter (DC) | 0–200 mA | 3 |
-| 4 | Breadboard | — | 1 |
-| 5 | Regulated Power Supply | 0–30 V | 1 |
-| 6 | Connecting wires | — | As required |
+KVL: Kirchhoff's Voltage Law states that the sum of the voltage differences around any closed loop in a circuit must be zero. A loop in a circuit is any path that ends at the same point at which it starts.
 
-## THEORY
+KCL: Kirchhoff's Current Law states that the algebraic sum of the currents entering and leaving a node is equal to zero. By convention, currents entering the node are positive, and those leaving a node are negative.
 
-**KVL (Kirchhoff's Voltage Law):** Kirchhoff's Voltage Law states that the algebraic sum of all voltages around any closed loop in a circuit is zero.
+PROCEDURE:
 
-Formula: V = V1 + V2 + V3
+a. KVL:
 
-**KCL (Kirchhoff's Current Law):** Kirchhoff's Current Law states that the total current entering a junction is equal to the total current leaving the junction.
+Connect as per the circuit diagram.
+Check if the RPS voltage is set to zero voltage.
+Check all the meters for null position.
+Switch on the RPS.
+Set the input voltage to a value between 0V to 30V.
+Record the voltage values shown in the voltmeter connected across each resistor.
+Take readings for different values of input voltage and tabulate them.
 
-Formula: I(in) = I1 + I2 + I3
+b. KCL:
 
-## PROCEDURE
+Connect as per the circuit diagram.
+Check if the RPS voltage is set to zero voltage.
+Check all the meters for null position.
+Switch on the RPS.
+Set the input voltage to a value between 0V to 30V.
+Record the current values shown in the ammeters connected to each resistor.
+Take readings for different values of input voltage and tabulate them.
+CIRCUIT DIAGRAM:
+a. KVL:
 
-### A. KVL
+!KVL Circuit Diagram
 
-1. Connect the circuit as shown in the KVL circuit diagram.
-2. Set the regulated power supply voltage to zero.
-3. Check the voltmeters for proper zero readings.
-4. Switch on the power supply and set the input voltage to 10 V.
-5. Measure the voltage drop across each resistor.
-6. Record the readings and calculate the total voltage drop.
-7. Verify that the total voltage drop is approximately equal to the supply voltage.
+b. KCL:
 
-### B. KCL
+!KCL Circuit Diagram
 
-1. Connect the circuit as shown in the KCL circuit diagram.
-2. Set the regulated power supply voltage to zero.
-3. Check the ammeters for proper zero readings.
-4. Switch on the power supply and set the input voltage to 10 V.
-5. Measure the incoming current and the currents flowing through the branches.
-6. Record the readings and calculate the total outgoing current.
-7. Verify that the incoming current equals the total outgoing current.
+Calculation:
+a. KVL:
 
-### A. Verification of KVL
+Given:
 
-Supply voltage = 10 V
+Supply voltage, V = 100V
 
-Voltage across R1 = 1.42 V
+R1 = 100Ω, R2 = 200Ω, R3 = 150Ω
 
-Voltage across R2 = 5.34 V
+Total resistance,
 
-Voltage across R3 = 3.20 V
+R = R1 + R2 + R3
 
-According to KVL:
+R = 100 + 200 + 150 = 450Ω
 
-Total voltage drop = V1 + V2 + V3
+Current through the circuit,
 
-= 1.42 + 5.34 + 3.20
+I = V/R = 100/450 = 0.2222A
 
-= 9.96 V
+Voltage across R1,
 
-Supply voltage = 10 V
+V1 = IR1 = 0.2222 × 100 = 22.22V
 
-Total voltage drop = 9.96 V
+Voltage across R2,
 
-Therefore, 10 V ≈ 9.96 V.
+V2 = IR2 = 0.2222 × 200 = 44.44V
+
+Voltage across R3,
+
+V3 = IR3 = 0.2222 × 150 = 33.33V
+
+According to KVL,
+
+V = V1 + V2 + V3
+
+100 = 22.22 + 44.44 + 33.33
+
+100 ≈ 99.99V
 
 Hence, KVL is verified.
 
-### B. Verification of KCL
+b. KCL:
 
-Incoming current = 0.50 A
+From the given circuit diagram, the displayed ammeter readings are:
 
-Current through R2 = 0.25 A
+Incoming current, I1 = 1.20A
 
-Current through R3 = 0.16 A
+Outgoing currents:
 
-Current through R4 = 0.09 A
+I2 = 0.39A
 
-According to KCL:
+I3 = 0.34A
 
-Incoming current = Total outgoing current
+I4 = 0.47A
 
-= 0.25 + 0.16 + 0.09
+According to KCL,
 
-= 0.50 A
+I1 = I2 + I3 + I4
 
-Therefore, incoming current = outgoing current = 0.50 A.
+I1 = 0.39 + 0.34 + 0.47
 
-Hence, KCL is verified.
+I1 = 1.20A
 
-## TABULATION
+Therefore,
 
-### A. KVL
+1.20A = 1.20A
 
-| S.No. | Resistor | Resistance | Voltage Drop |
-|---|---|---|---|
-| 1 | R1 | 4 ohms | 1.42 V |
-| 2 | R2 | 15 ohms | 5.34 V |
-| 3 | R3 | 9 ohms | 3.20 V |
-| | Total voltage drop | | 9.96 V |
-| | Supply voltage | | 10 V |
+Hence, KCL is verified using the displayed ammeter readings.
 
-### B. KCL
+## Tabulation:
 
-| S.No. | Branch | Resistance | Current |
-|---|---|---|---|
-| 1 | Incoming current | — | 0.50 A |
-| 2 | Through R2 | 6 ohms | 0.25 A |
-| 3 | Through R3 | 9 ohms | 0.16 A |
-| 4 | Through R4 | 16 ohms | 0.09 A |
-| | Total outgoing current | | 0.50 A |
+### a. KVL:
 
-## RESULT
+| S.No. | Supply Voltage (V) | V1 (V) | V2 (V) | V3 (V) | Total Voltage (V) |
+|---|---:|---:|---:|---:|---:|
+| 1 | 100 | 22.2 | 44.4 | 33.3 | 99.9 |
+| 2 | 80 | 17.8 | 35.6 | 26.7 | 80.1 |
+| 3 | 60 | 13.3 | 26.7 | 20.0 | 60.0 |
 
-Thus, Kirchhoff's Laws were verified using the given circuit simulations.
+### b. KCL:
 
-a. **KVL is verified:** The total voltage drop (9.96 V) is approximately equal to the supply voltage (10 V).
+| S.No. | Supply Voltage (V) | Incoming Current I1 (A) | Current I2 (A) | Current I3 (A) | Current I4 (A) | Total Outgoing Current (A) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 120 | 1.20 | 0.39 | 0.34 | 0.47 | 1.20 |
+| 2 | 100 | 1.00 | 0.33 | 0.28 | 0.39 | 1.00 |
+| 3 | 80 | 0.80 | 0.26 | 0.23 | 0.31 | 0.80 |
 
-b. **KCL is verified:** The total incoming current (0.50 A) is equal to the total outgoing current (0.50 A).
-<img width="720" height="1280" alt="WhatsApp Image 2026-09-30 at 16 28 00" src="https://github.com/user-attachments/assets/8726327c-4b1d-486f-8e5d-87d624f0db3a" />
-<img width="720" height="1280" alt="WhatsApp Image 2026-09-30 at 16 28 00 (1)" src="https://github.com/user-attachments/assets/9a660968-1824-4747-8207-287a2feef8a6" />
+<img width="1490" height="685" alt="kvl circuit diagram" src="https://github.com/user-attachments/assets/42b21d07-b618-409f-9320-70ebb35b42cd" />
+<img width="1242" height="671" alt="kvl output" src="https://github.com/user-attachments/assets/cb04ffd7-8015-494a-8917-150a0e429a0e" />
+<img width="1432" height="856" alt="kcl circuit diagram" src="https://github.com/user-attachments/assets/1ca2efc2-de97-4d60-9e80-81c4fe17e3e8" />
+<img width="1414" height="839" alt="kcl output" src="https://github.com/user-attachments/assets/1cc8ba9b-ff0a-468e-bd21-4d422e67a158" />
+<img width="900" height="1600" alt="kvl calculation" src="https://github.com/user-attachments/assets/2bd84ae2-bbd6-4e34-8f58-5e9a5a2e9c8c" />
+<img width="900" height="1600" alt="kcl calculation (1)" src="https://github.com/user-attachments/assets/d5054c0e-2375-4d2f-9ad0-6958c398edf1" />
+<img width="900" height="1600" alt="kcl calculation (2)" src="https://github.com/user-attachments/assets/3ddabfb4-dadd-4579-aad1-2af429e13c02" />
